@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photographer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="gallery.html">Portfolio</a></li>
+
+      </ul>
+    </nav>     
+    <h1>Kamalography</h1>
+  </header>
+  <main>
+    <section class="hero" style="display: flex; align-items: flex-start; gap: 2rem; padding-top: 3em; padding-bottom: 2em;">
+      <div style="padding-right:100px;font-size:20px; display: flex; flex-direction: column; justify-content: flex-start;">
+        <h2 style="margin-top:0;">Capturing Moments</h2>
+        <p style="margin-top:0.5em;">I have built a strong foundation in videography and photography over the past 6 years in the industry. I began with my involvement as a cameraman on First Avenue Middle School's news program and eventually working my way up to working with clients such as eXp Realty, RE/MAX, NAHREP, Agents Helping Agents and much more. I was able to progress from my humble beginnings of borrowing cameras from my high school news team to building my own professional rig that can shoot cinematic and industry-leading videos and mind-blowing pictures. It's clear that I am passionate and dedicated to this field, and I'm sure I will continue to grow and learn in my career as a videographer and photographer. I'm more than happy to give you the content you deserve to capture key moments during events, make you shine in your portraits, or have your listing stand out above the rest. </p>
+      </div>
+      <div style="flex: 1; text-align: right; display: flex; align-items: flex-start; justify-content: flex-end;">
+        <img src="Calvin Grad + San Diego-244.jpg" style="margin-right: 5em; width:100%;max-width:450px;min-width:250px;border-radius:28px;" alt="Portfolio Image">
+      </div>
+    </section>
+
+    <section class="services-highlight">
+      <h2 style="text-align:center; margin-bottom: 1.2em; letter-spacing:0.04em;">What I Offer</h2>
+      <div class="services-cards">
+        <div class="service-card drone">
+       
+          <h3>Drone Work</h3>
+          <p>Stunning aerial photos and videos for real estate, events, and more.</p>
+        </div>
+        <div class="service-card video">
+          
+          <h3>Videography</h3>
+          <p>Professional video production to tell your story, showcase your brand, or capture weddings.</p>
+        </div>
+        <div class="service-card photo">
+          
+          <h3>Photography</h3>
+          <p>High-quality photography for portraits, listings, events, graduation and more.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <div id="chatbot-widget">
+      <div id="chatbot-header" onclick="toggleChatbot()">Chat with us!</div>
+      <div id="chatbot-body" style="display:none;">
+        <div id="chatbot-messages"></div>
+        <div id="chatbot-typing" style="display:none;color:#888;font-size:0.9em;margin-bottom:4px;">Bot is typing...</div>
+        <input id="chatbot-input" type="text" placeholder="Ask a question..." autocomplete="off" onkeydown="if(event.key==='Enter'){sendChatbotMessage();}">
+        <button onclick="sendChatbotMessage()">Send</button>
+      </div>
+    </div>
+    <script src="scripts.js"></script>
+
+  </main>
+  <footer>
+      <div class = footer-links>
+        <h2>Quick Links</h2>
+          <div class = "socials">
+            <a href="https://www.instagram.com/kamalographybusiness/" style="display:inline-block; margin-right: 16px;">
+              <button style="background-color: #000000; border-radius: 100px; width:90px; height:72px; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+              <img src="Kimages/instagram.png" style="width:40px; height:40px;">
+              </button>
+            </a>
+            <a href="https://linktr.ee/kamalography" style="display:inline-block;">
+              <button style="background:#000000; border-radius:50%; width:72px; height:72px; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+              <img src="Kimages/icons8-linktree-48.png" style="width:40px; height:40px;">
+              </button>
+            </a>
+          </div>
+  </footer>
+</body>
+</html>

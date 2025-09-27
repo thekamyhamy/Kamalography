@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photography Chatbot</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    #chatbox {
+      width: 300px;
+      height: 400px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      overflow-y: auto;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+    #userInput {
+      width: 80%;
+      padding: 5px;
+    }
+    #sendBtn {
+      padding: 5px;
+    }
+    .message { margin: 5px 0; }
+    .user { text-align: right; color: blue; }
+    .bot { text-align: left; color: green; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul style="list-style:none;display:flex;gap:2em;justify-content:center;padding:0;margin:0;background:#222;">
+        <li><a href="index.html" style="color:#fff;text-decoration:none;font-weight:bold;">Home</a></li>
+        <li><a href="contact.html" style="color:#fff;text-decoration:none;font-weight:bold;">Contact</a></li>
+        <li><a href="gallery.html" style="color:#fff;text-decoration:none;font-weight:bold;">Portfolio</a></li>
+        <li><a href="chat.html" style="color:#fff;text-decoration:underline;font-weight:bold;">Chat</a></li>
+      </ul>
+    </nav>
+    <h1 style="text-align:center;">Photography Chatbot</h1>
+  </header>
+
+  <div id="chatbox">
+    <div id="chatlog"></div>
+    <input type="text" id="userInput" placeholder="Ask me about photography...">
+    <button id="sendBtn">Send</button>
+  </div>
+
+  <footer style="background:#222;color:#fff;text-align:center;padding:1em 0;margin-top:2em;">
+    &copy; 2025 Kamalography
+  </footer>
+
+<script>
+  const chatlog = document.getElementById("chatlog");
+  const input = document.getElementById("userInput");
+
+  function addMessage(text, sender) {
+    const msg = document.createElement("div");
+    msg.classList.add("message", sender);
+    msg.textContent = text;
+    chatlog.appendChild(msg);
+    chatlog.scrollTop = chatlog.scrollHeight;
+  }
+
+  function botResponse(userText) {
+    let response = "I’m not sure about that. Try asking about pricing, portfolio, or booking.";
+    if (userText.includes("pricing")) response = "My sessions start at $200.";
+    if (userText.includes("portfolio")) response = "You can view my portfolio on the 'Gallery' page.";
+    if (userText.includes("booking")) response = "You can book a session via the 'Contact' page.";
+    return response;
+  }
+
+  document.getElementById("sendBtn").addEventListener("click", () => {
+    const userText = input.value.trim().toLowerCase();
+    if (!userText) return;
+    addMessage(userText, "user");
+    const reply = botResponse(userText);
+    setTimeout(() => addMessage(reply, "bot"), 500);
+    input.value = "";
+  });
+</script>
+
+</body>
+</html>

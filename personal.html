@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="gallery.html">Portfolio</a></li>
+        </ul>
+    </nav>
+    <h1>Personal</h1>
+</header>
+<main>
+    <section class="personal-gallery">
+      <h3>SAQUOIA</h3>
+        <div class="personal-grid">
+ 
+           <img src = "personal/Sequoia (9).jpg" alt="Sequoia 3">
+          <img src = "personal/Sequoia (2).jpg" alt="Sequoia 2">
+          <img src = "personal/Sequoia (3).jpg" alt="Sequoia 3">
+          <img src = "personal/Sequoia (4).jpg" alt="Sequoia 1">
+          <img src = "personal/Sequoia (5).jpg" alt="Sequoia 2">
+          <img src = "personal/Sequoia (6).jpg" alt="Sequoia 3">
+          <img src = "personal/Sequoia (10).jpg" alt="Sequoia 1">
+          <img src = "personal/Sequoia (11).jpg" alt="Sequoia 2">
+          <img src = "personal/Sequoia (12).jpg" alt="Sequoia 3">          
+          <img src = "personal/Sequoia (1).jpg" alt="Sequoia 1">
+           <img src = "personal/Sequoia (8).jpg" alt="Sequoia 2">
+          <img src = "personal/Sequoia (7).jpg" alt="Sequoia 1">
+        </div>
+    </section>
+
+          
+
+ <section class="personal-gallery">
+          <h3> SAN DIEGO ZOO</h3>
+          <div class="personal-grid">
+            <img src = "personal/Copy of San Diego Zoo-5.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-6.jpg" alt="Zoo 1">
+                        <img src = "personal/Copy of San Diego Zoo-15.jpg" alt="Zoo 1">
+          <img src = "personal/Copy of San Diego Zoo-16.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-8.jpg" alt="Zoo 1">
+           <img src = "personal/Copy of San Diego Zoo-9.jpg" alt="Zoo 1">
+
+            <img src = "personal/Copy of San Diego Zoo-12.jpg" alt="Zoo 1">
+                      <img src = "personal/Copy of San Diego Zoo-7.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-19.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-20.jpg" alt="Zoo 1">
+             <img src = "personal/Copy of San Diego Zoo-75.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-76.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-82.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-84.jpg" alt="Zoo 1">  
+             <img src = "personal/Copy of San Diego Zoo-18.jpg" alt="Zoo 1">     
+                       <img src = "personal/Copy of San Diego Zoo-23.jpg" alt="Zoo 1">   
+                                   <img src = "personal/Copy of San Diego Zoo-1.jpg" alt="Zoo 1">
+            <img src = "personal/Copy of San Diego Zoo-4.jpg" alt="Zoo 1"> 
+        </div>
+        </section>
+          
+        <section class="personal-gallery">
+          <h3> Ninja ZX-6R </h3>
+          <div class="personal-grid">
+            <img src = "personal/bike (1).png" alt="bike">
+     
+              <img src = "personal/bike (3).png" alt="bike">
+               <img src = "personal/bike (4).png" alt="bike">
+                <img src = "personal/bike (5).png" alt="bike">
+                        <img src = "personal/bike (2).png" alt="bike">
+          </div>
+        </section>
+
+
+<section class="personal-gallery">
+        <h3>DILJIT DOSANJH</h3>
+          <div class="events-video">
+    <video controls style="height:80%; max-height: 500px;width:100%;max-width:700px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.12);margin-top:5em;">
+      <source src="personal/SnapInsta.to_AQPs6ZyHQi6iJo77gDxbMI3I0kdGbKl2BBke-HhjhFh_Z6HBkEmfbw8Fx7PQ_AojWyB3iWTWeoMV0ShOik2R_LfveXarc4MEvlB9uFY.mp4" type="video/mp4">
+    </video>
+  </div>
+  <h3>GURPREET AND ANKITA</h3>
+  <div class="events-video">
+    <video controls style="height:80%; max-height: 500px; width:100%;max-width:700px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,0.12);margin-top:5em;">
+      <source src="personal/Gurpreet and Ankita.mp4" type="video/mp4">
+    </video>
+  </div>
+    </section>
+</main>
+
+
+
+
+
+
+<footer>
+    Kamalography
+</footer>
+<div class="popup-image">
+  <span>&times;</span>
+  <img src="" alt="popup">
+</div>
+<script>
+  document.querySelectorAll(
+    '.realestate-grid img, .protraits-grid img, .personal-grid img, .events-grid img'
+  ).forEach(image => {
+    image.onclick = () => {
+      document.querySelector('.popup-image').style.display = 'block';
+      document.querySelector('.popup-image img').src = image.getAttribute('src');
+    }
+  });
+  document.querySelector('.popup-image span').onclick = () => {
+    document.querySelector('.popup-image').style.display = 'none';
+  }
+</script>
+    </body>
+
+</html>
